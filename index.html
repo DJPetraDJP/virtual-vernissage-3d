@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtual Vernissage 3D</title>
+    <style>
+        body { margin: 0; overflow: hidden; }
+        canvas { display: block; }
+        #controls {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background: rgba(0,0,0,0.5);
+            padding: 10px;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+        button { margin: 5px; }
+    </style>
+</head>
+<body>
+    <div id="controls">
+        <h2>Music Box</h2>
+        <button onclick="playTrack(0)">Track 1</button>
+        <button onclick="playTrack(1)">Track 2</button>
+        <button onclick="playTrack(2)">Track 3</button>
+        <p>Click to play music. Pictures are placeholders - replace image URLs in script.js</p>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
